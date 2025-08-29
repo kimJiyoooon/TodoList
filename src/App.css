@@ -1,0 +1,148 @@
+.contents{
+  width: 600px;
+  height: auto;
+  position: relative;
+  margin: 0 auto;
+  min-height: 480px; /* 최소 높이 설정 */
+}
+
+.title{
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.background-image{
+  width: 100%;
+  height: auto;
+}
+
+.area {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* 중앙 정렬 */
+  width: 80%;
+  min-height: 60%;
+  max-height: 60%;
+  overflow-y:auto;
+}
+
+/* 스크롤바 전체 */
+.area::-webkit-scrollbar {
+  width: 15px;
+}
+
+/* 스크롤바 트랙(배경) */
+.area::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* 스크롤바 핸들(움직이는 부분) */
+.area::-webkit-scrollbar-thumb {
+  background: white;
+  border-radius: 8px;
+}
+
+/* 스크롤바 핸들 hover 시 */
+.area::-webkit-scrollbar-thumb:hover {
+  background: #b4b4b4;
+}
+
+.enterarea{
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+}
+
+.todo-item {
+  display: inline-block; /* 텍스트 길이에 따라 크기 조정 */
+  padding: 12px 24px; /* 내부 여백 설정 */
+  margin: 8px 0;
+  background-blend-mode: plus-lighter, plus-lighter, color-burn, plus-lighter;
+  box-shadow: inset 16px 16px 9px -18px rgba(255, 255, 255, 0.5),
+    inset -12px -12px 6px -14px #B3B3B3,
+    inset 2px 2px 1px -2px #B3B3B3,
+    inset 0px 0px 22px rgba(242, 242, 242, 0.5);
+  border-radius: 32px;
+  color: white;
+  font-family: 'SF Pro', sans-serif;
+  font-size: 18px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.todo-item span {
+  color: white;
+}
+
+.plus-item {
+  padding: 12px 24px; /* 내부 여백 설정 */
+  margin: 8px 0;
+  background-blend-mode: plus-lighter, plus-lighter, color-burn, plus-lighter;
+  box-shadow: inset 16px 16px 9px -18px rgba(255, 255, 255, 0.5),
+    inset -12px -12px 6px -14px #B3B3B3,
+    inset 2px 2px 1px -2px #B3B3B3,
+    inset 0px 0px 22px rgba(242, 242, 242, 0.5);
+  border-radius: 32px;
+  color: white;
+  font-family: 'SF Pro', sans-serif;
+  font-size: 24px;
+  font-style: bold;
+  text-align: center;
+  cursor: pointer;
+}
+
+.plus-item span {
+  color: white;
+}
+
+.plus-input{
+  border: 1px solid rgba(255, 255, 255, 0.429);
+  border-radius: 16px;
+  background-color: transparent;
+  color: white;
+  transform: translate(0, -15%);
+  padding: 12px 16px;
+  width: 80%;
+  font-size: 18px;
+  box-sizing: border-box;
+  outline: none;
+  margin-right: 30px; /* 오른쪽에 여유 공간 추가 */
+}
+
+.delete-button {
+  background-color: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 12px;
+}
+
+.delete-button:hover {
+  border-radius: 100%;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.delete-button:focus {
+  outline: none; /* 포커스 상태에서 테두리 제거 */
+}
+
+.add-button{
+  background-color: transparent;
+  padding : 10px 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.add-button:focus{
+  outline: none; /* 포커스 상태에서 테두리 제거 */
+}
